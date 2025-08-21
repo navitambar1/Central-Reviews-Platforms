@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brandDark text-white font-sans;
+}
+
+select, input, button {
+  @apply text-black;  
+}
+
+button {
+  @apply bg-brandGold text-brandDark font-semibold px-3 py-1 rounded hover:bg-yellow-500 transition;
+}
